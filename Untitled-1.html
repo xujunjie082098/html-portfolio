@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xu Junjie's Portfolio</title>
+    <style>
+        hr { border: none; border-top: 1px solid #000; margin: 20px 0; }
+        .project-section { margin-bottom: 40px; }
+        .movie-item { margin: 15px 0; }
+        /* 确保图片在容器内显示，不会溢出 */
+        .birthday-img { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+    <h1>Xu Junjie's Portfolio</h1>
+    <h2>I'm a Web Developer</h2>
+    <hr>
+
+    <!-- 1. 电影排名项目区域 -->
+    <div class="project-section">
+        <h3><a href="movie-ranking.html">Movie Ranking Project</a ></h3>
+        <h4>The Best Movies According to Xu Junjie</h4>
+        <p>My top 3 movies of all-time.</p >
+        <hr>
+
+        <div class="movie-item">
+            <h5>Spirited Away</h5>
+            <p>This is my favourite anime. I love the beautiful images.</p >
+        </div>
+        <div class="movie-item">
+            <h5>Ex Machina</h5>
+            <p>Really cool sci-fi movie.</p >
+        </div>
+        <div class="movie-item">
+            <h5>Drive</h5>
+            <p>Super beautiful film. Really artistic.</p >
+        </div>
+    </div>
+
+    <!-- 2. 生日邀请项目区域 -->
+    <div class="project-section">
+        <h3><a href="birthday-invite.html">Birthday Invite Project</a ></h3>
+        <h4>It's My Birthday!</h4>
+        <p>On the 8th December</p >
+        <!-- 注意：图片路径根据你左边的文件结构，可能需要改为 assets/images/birthday-cake.png -->
+        <img src="birthday-cake.png" alt="Colorful birthday cake" class="birthday-img">
+        
+        <p><strong>What to bring:</strong></p >
+        <ul>
+            <li>Baloons (I love baloons)</li>
+            <li>Cake (I'm really good at eating)</li>
+            <li>An appetite (There will be lots of food)</li>
+        </ul>
+    </div>
+
+    <hr>
+    <!-- 3. 底部链接：直接跳转到对应的 html 文件 -->
+    <footer>
+        <a href="about.html">About Me</a >
+        <a href="contact.html">Contact Me</a >
+    </footer>
+</body>
+</html>
